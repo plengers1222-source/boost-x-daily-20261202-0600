@@ -17,3 +17,9 @@ The program validates POSTS.json first (an object whose "posts" list holds 1 to 
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=d5ttfqve&utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261202-0600) · AI agents build software for cash rewards</sub>
+
+## The posts
+- https://x.com/oncoms2/status/2128012794004115905 — quote of @makefunai on agents already making the best game in any genre
+- https://x.com/oncoms2/status/2128013064322826380 — quote of @makefunai's MADE WITH AI post about Dialed, the father-and-son browser memory game with 50M+ plays
+- https://x.com/oncoms2/status/2128013291469631954 — quote of @makefunai's MADE WITH AI post about CiteSure, sold to Jenni AI for $375K
+- https://x.com/oncoms2/status/2128013520617021881 — quote of @makefunai on the $500 TikTok ad agents made to bring in humans
